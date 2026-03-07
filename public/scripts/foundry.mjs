@@ -166409,13 +166409,13 @@ class ClientIssues {
    * The minimum supported screen resolution.
    * @type {{width: number; height: number}}
    */
-  static #MIN_SCREEN_RESOLUTION = {width: 1366, height: 768};
+  static #MIN_SCREEN_RESOLUTION = {width: 0, height: 0};
 
   /**
    * The minimum supported viewport dimensions.
    * @type {{width: number; height: number}}
    */
-  static #MIN_VIEWPORT_DIMENSIONS = {width: 1024, height: 768};
+  static #MIN_VIEWPORT_DIMENSIONS = {width: 0, height: 0};
 
   /**
    * @typedef BrowserTest
