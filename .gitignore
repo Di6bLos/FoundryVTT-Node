@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# TypeScript declaration output (tsconfig.json → outDir: "./_dts")
+_dts/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
